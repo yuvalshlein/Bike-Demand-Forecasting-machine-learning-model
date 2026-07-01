@@ -122,7 +122,7 @@ avoids relying on raw station identity and instead uses:
 ## How to Run
 
 ```bash
-cd submissions/challenge_1_322935107_322694654_207882036_208002550
+cd submissions/challenge_1
 python train.py
 ```
 
